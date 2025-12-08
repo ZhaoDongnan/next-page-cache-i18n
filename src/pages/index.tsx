@@ -17,7 +17,7 @@ export default function Page() {
   return (
     <>
       {/* 翻译后的标题，使用index_page命名空间 */}
-      <h1>{t('title', { ns: 'index_page' })}</h1>
+      <h1>{t('index_page:title')}</h1>
       {/* 语言选择器 */}
       <I18nLngSelector />
     </>
